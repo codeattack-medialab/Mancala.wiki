@@ -1,3 +1,3 @@
 # Mancala Zero Exp
 
-[[Documento de diseño del juego (GDD)]]
+[[Documento de diseño del juego]]
