@@ -1,0 +1,1 @@
+# Mancala (Bao de Zanzíbar)
