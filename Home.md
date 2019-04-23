@@ -3,8 +3,7 @@
 ## Documentación para el desarrollo del juego
 
 * [[Documento de diseño del juego]] (GDD)
-* [[Arte conceptual y bocetos]]
-* [[Ideas y comentarios]]
+* [[Prototipos y arte conceptual]]
 
 ## Coordinación de tareas
 
