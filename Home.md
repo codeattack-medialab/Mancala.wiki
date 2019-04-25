@@ -9,6 +9,10 @@
 
 Hay un [tablero en Trello](https://trello.com/b/WNcJ6R3R/mancala) para controlar la lista de tareas y las personas encargadas.
 
+| Tareas | Encargado/a
+| ------ | ------------
+| Diseño de pantallas | Rubén
+
 ## Software necesario
 
 | Software            | Versión
