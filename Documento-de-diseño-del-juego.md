@@ -18,6 +18,10 @@ La primera pantalla será la pantalla de título, que tendrá los elementos bás
 En la misma pantalla, si se coloca el cursor sobre las opciones, aparece al lado una
 breve descripción de cada opción.
 
+### Tutorial
+
+Pantalla pendiente de definir.
+
 ### Pantalla de carga
 
 Todas las transiciones que lo requieran tendrán pantalla de carga, podríamos poner algunas curiosidades del apartado historia.
