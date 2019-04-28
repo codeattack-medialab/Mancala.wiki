@@ -11,7 +11,7 @@ Hay un [tablero en Trello](https://trello.com/b/WNcJ6R3R/mancala) para controlar
 
 | Tareas | Encargado/a
 | ------ | ------------
-| Diseño de pantallas | Rubén
+| Diseño de pantallas | rubendesanjuan
 
 ## Software necesario
 
