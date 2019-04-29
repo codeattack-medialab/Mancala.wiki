@@ -7,7 +7,7 @@
 La primera pantalla será la pantalla de título, que tendrá los elementos básicos:
 * Titulo
 * Lista de opciones
-  * Jugar contra IA: Si hay dificultad variable, antes de la transición aparecerá una pequeña pantalla donde elegirla. Jugador inicial al azar.
+  * Jugar contra IA: Si hay dificultad variable, antes del cambio de escena aparecerá una pequeña pantalla donde elegirla. Jugador inicial al azar.
   *Cargar partida/repetición: (en la pantalla de carga indicar si esa partida es multi o un jugador. Las repeticiones están en una columnda/separado explícitamente de las partidas guardadas.
   * Multijugador local: Será en la misma pantalla sin girar tablero: Ambos jugadores eligen nombre, y quien juega "abajo" y "arriba" del tablero se hace al azar. Jugador inicial al azar.
   * Tutorial : Explica al jugador las reglas del juego, se propone que se hagan dos tutoriales, uno básico y uno avanzado. Existe un enlace a un video de youtube creado por un tercero con un tutorial extenso por el cual podemos aprender bien las reglas: https://www.youtube.com/watch?v=ZPg_0Mb-BUU&feature=youtu.be.
