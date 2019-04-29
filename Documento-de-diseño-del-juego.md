@@ -27,7 +27,9 @@ No es necesario pantalla de carga.
 
 Elementos de la pantalla (El cambio de turno se produce al terminar la animación del movimiento).
 
-* Tablero
+* Tablero.
+* Al colocar una ficha, aparecen dos flechas encima de la casilla elegida. Al poner el ratón encima se resalta la casilla donde terminaría la jugada en caso de ir en un sentido u otro y qué se captura. Se podrá elegir el sentido pulsando la flecha o las casillas adyacentes.
+* Al caer en la casilla cuadrada, aparece un menú pequeño (no mucho más grande que el tamaño de la casilla), con las opciones posibles para dicha casilla.
 * Indicador de fichas en juego, fichas por colocar.
 * Aparecerán explícitamente las fichas del jugador no colocadas fuera del tablero, en su lado,y las de la máquina, al suyo.
 * ¿temporizador si hay tiempo?
