@@ -23,7 +23,7 @@ breve descripción de cada opción.
 
 No es necesario pantalla de carga. 
 
-### Juego contra IA
+### Juego contra IA:
 
 Elementos de la pantalla (El cambio de turno se produce al terminar la animación del movimiento).
 
@@ -49,6 +49,7 @@ ha ganado, posteriormente se abre otro menú en la misma pantalla).
 (¿No sería muy difícil guardar la partida?).
 
 ### Tutorial
+
 Habrá dos tutoriales, uno básico y otro más avanzado. Al iniciar el tutorial se podrá elegir entre el tutorial básico y el avanzado. Se abrirá en una escena aparte.
 Se explicará el juego por pasos, en un inicio se explica de manera genérica el juego, luego los elemento de pantalla y a continuación las reglas. La explicación aparecerá en un cuadro de texto y el jugador ejecutará los movimientos. Podrá retroceder en cualquier momento por si necesita repetir algo.
 Aparecerán los mismos elementos que en la partida normal, pero sin tiempo y los movimientos bloqueados a ciertas casillas, para controlar los movimientos que se harán en el tutorial.
@@ -57,5 +58,9 @@ Aparecerán los mismos elementos que en la partida normal, pero sin tiempo y los
 
 Similar pero aparecen los nombres donde se indica quien está jugando. No se puede elegir el mismo nombre. Al guardar, también hay que guardar los nombres.
 
-### Repetir partida.
+### Repetir partida
+
 La partida se reproduce automáticamente. Se puede pausar, avanzar o retroceder pasos.
+
+### Historia del mancala y el Bao
+En una escena a parte se expone la información.
