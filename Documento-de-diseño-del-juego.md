@@ -8,8 +8,9 @@ La primera pantalla será la pantalla de título, que tendrá los elementos bás
 * Titulo
 * Lista de opciones
   * Jugar contra IA: Si hay dificultad variable, antes de la transición aparecerá una pequeña pantalla donde elegirla. Jugador inicial al azar.
+  *Cargar partida/repetición: (en la pantalla de carga indicar si esa partida es multi o un jugador. Las repeticiones están en una columnda/separado explícitamente de las partidas guardadas.
   * Multijugador local: Será en la misma pantalla sin girar tablero: Ambos jugadores eligen nombre, y quien juega "abajo" y "arriba" del tablero se hace al azar. Jugador inicial al azar.
-  * Tutorial : Explica al jugador las reglas del juego, se propone que se hagan dos tutoriales, uno básico y uno avanzado. Existe un enlace a un video de youtube creado por un tercero con un tutorial extenso por el cual podemos aprender bien las reglas: https://www.youtube.com/watch?v=3V8d60Dq3CA.
+  * Tutorial : Explica al jugador las reglas del juego, se propone que se hagan dos tutoriales, uno básico y uno avanzado. Existe un enlace a un video de youtube creado por un tercero con un tutorial extenso por el cual podemos aprender bien las reglas: https://www.youtube.com/watch?v=ZPg_0Mb-BUU&feature=youtu.be.
   * Historia del mancala y el Bao: explicará de manera breve la historia y motivación del juego.
 * Opciones: Esta opción se introducirá de necesitarse. Por ejemplo, podrá ajustarse ciertos colores del diseño o la dificultad la de IA.
 * Salir
@@ -18,13 +19,9 @@ La primera pantalla será la pantalla de título, que tendrá los elementos bás
 En la misma pantalla, si se coloca el cursor sobre las opciones, aparece al lado una
 breve descripción de cada opción.
 
-### Tutorial
-
-Pantalla pendiente de definir.
-
 ### Pantalla de carga
 
-Todas las transiciones que lo requieran tendrán pantalla de carga, podríamos poner algunas curiosidades del apartado historia.
+No es necesario pantalla de carga. 
 
 ### Juego contra IA
 
@@ -39,15 +36,26 @@ Elementos de la pantalla (El cambio de turno se produce al terminar la animació
 * Un icono de opciones, accesible mediante escape o sucedáneo, mientras este menú esté abierto, el juego se pausa.
   * Reanudar.
   * Reiniciar.
-  * Guardar (Esto hay que hablarlo)
+  * Guardar partida/cargar (hay que hablar si introducir algo para que no se puedan retroceder pasos, como autoguardar al salir)
   * Volumen
   * Salir
 * Transición entre primera y segunda fase: una simple animación avisando, lo más simple y rápido posible, por ejemplo, que cambie el marcador que indica fase con una animación y un leve sonido y ya.
 * Fin de partida y ganador (un “Cartel” que aparece en pantalla y dice quien
 ha ganado, posteriormente se abre otro menú en la misma pantalla).
-* Pantalla de fin de partida: Repetir partida y salir a menú como opciones
-(¿No sería muy difícil guardar la partida?)
+* Pantalla de fin de partida: 
+  *Repetir partida.
+  *Guardar repetición.
+  *Salir a menú.
+(¿No sería muy difícil guardar la partida?).
+
+### Tutorial
+Habrá dos tutoriales, uno básico y otro más avanzado. Al iniciar el tutorial se podrá elegir entre el tutorial básico y el avanzado. Se abrirá en una escena aparte.
+Se explicará el juego por pasos, en un inicio se explica de manera genérica el juego, luego los elemento de pantalla y a continuación las reglas. La explicación aparecerá en un cuadro de texto y el jugador ejecutará los movimientos. Podrá retroceder en cualquier momento por si necesita repetir algo.
+Aparecerán los mismos elementos que en la partida normal, pero sin tiempo y los movimientos bloqueados a ciertas casillas, para controlar los movimientos que se harán en el tutorial.
 
 ### Multijugador local
 
-Similar pero aparecen los nombres donde se indica quien está jugando. No se puede elegir el mismo nombre.
+Similar pero aparecen los nombres donde se indica quien está jugando. No se puede elegir el mismo nombre. Al guardar, también hay que guardar los nombres.
+
+### Repetir partida.
+La partida se reproduce automáticamente. Se puede pausar, avanzar o retroceder pasos.
