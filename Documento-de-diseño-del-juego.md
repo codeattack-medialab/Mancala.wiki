@@ -28,14 +28,14 @@ No es necesario pantalla de carga.
 Elementos de la pantalla (El cambio de turno se produce al terminar la animación del movimiento).
 
 * Tablero.
-* Al colocar una ficha, aparecen dos flechas encima de la casilla elegida. Al poner el ratón encima se resalta la casilla donde terminaría la jugada en caso de ir en un sentido u otro y qué se captura. Se podrá elegir el sentido pulsando la flecha o las casillas adyacentes.
+* Al seleccionar una casilla, aparecen dos flechas encima de la casilla elegida y se resalta la casilla donde terminaría la jugada en caso de ir en un sentido u otro y qué se captura. Se podrá elegir el sentido pulsando la flecha o las casillas adyacentes. (las flechas y casillas estarán en diferente color, rojo izquierda y azul derecha, por si juega alguien daltónico).
 * Al caer en la casilla cuadrada, aparece un menú pequeño (no mucho más grande que el tamaño de la casilla), con las opciones posibles para dicha casilla.
-* Indicador de fichas en juego, fichas por colocar.
+* Fichas por colocar: aparecerán las propias fichas que quedan por poner, y un número que indica esta cantidad. Se podrá desactivar con la opción de "HUD minimalista", y activar con "HUD inmersivo". 
+* Fichas en juego por jugador, indica en una barra el porcentaje de fichas en juego entre el jugador 1 (rojo) y la  IA /jugador 2. Se podrá desactivar con la opción de "HUD minimalista", y activar con "HUD inmersivo". 
 * Aparecerán explícitamente las fichas del jugador no colocadas fuera del tablero, en su lado,y las de la máquina, al suyo.
-* ¿temporizador si hay tiempo?
 * Panel que indica quien está jugando.
 * Indicador de la fase de juego, la de siembra o la segunda.
-* Un icono de opciones, accesible mediante escape o sucedáneo, mientras este menú esté abierto, el juego se pausa.
+* Un icono de menú de juego, accesible mediante escape o sucedáneo, mientras este menú esté abierto, el juego se pausa y no se pueden hacer movimientos.
   * Reanudar.
   * Reiniciar.
   * Guardar partida/cargar (hay que hablar si introducir algo para que no se puedan retroceder pasos, como autoguardar al salir)
@@ -63,6 +63,12 @@ Similar pero aparecen los nombres donde se indica quien está jugando. No se pue
 ### Repetir partida
 
 La partida se reproduce automáticamente. Se puede pausar, avanzar o retroceder pasos.
+
+###Opciones de juego.
+Estos cambios prevalecen al cerrar el juego.
+* HUD inmersivo/minimalista: hace visible o no toda la información referente a las fichas fuera o dentro del tablero.
+ 
+*Cambiar dificultad: modifica la IA para que sea más fácil o difícil. Esta opción no aparece en multijugador.
 
 ### Historia del mancala y el Bao
 En una escena a parte se expone la información.
