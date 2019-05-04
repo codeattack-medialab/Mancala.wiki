@@ -69,7 +69,7 @@ La partida se reproduce automáticamente. Se puede pausar, avanzar o retroceder 
 Estos cambios prevalecen al cerrar el juego.
 * HUD inmersivo/minimalista: hace visible o no toda la información referente a las fichas fuera o dentro del tablero.
  
-*Cambiar dificultad: modifica la IA para que sea más fácil o difícil. Esta opción no aparece en multijugador.
+* Cambiar dificultad: modifica la IA para que sea más fácil o difícil. Esta opción no aparece en multijugador.
 
 ### Historia del mancala y el Bao
 En una escena a parte se expone la información.
