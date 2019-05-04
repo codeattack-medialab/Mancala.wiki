@@ -11,6 +11,7 @@ Hay un [tablero en Trello](https://trello.com/b/WNcJ6R3R/mancala) para controlar
 
 | Tareas | Encargado/a
 | ------ | ------------
+| Cerebro del juego (lógica + IA) | Gargonslipfisk
 | Diseño de pantallas | rubendesanjuan
 | Esquema de pantallas | zenvoid
 | Definir pantallas de tutoriales e historia |
@@ -25,6 +26,8 @@ Hay un [tablero en Trello](https://trello.com/b/WNcJ6R3R/mancala) para controlar
 ## Estado actual y calendario
 
 Fase de pre-producción. Planificación, diseño conceptual, bocetos y documentación de desarrollo.
+
+El [cerebro del juego](https://github.com/Gargonslipfisk/Mancala/) con la lógica e inteligencia artificial está siendo desarrollado en paralelo por Gargonslipfisk.
 
 El siguiente objetivo sería crear un prototipo jugable, con los requisitos:
 
