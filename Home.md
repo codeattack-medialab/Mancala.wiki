@@ -30,3 +30,7 @@ El siguiente objetivo sería crear un prototipo jugable, con los requisitos:
 
 * Pantalla de inicio: opción de empezar partida de 1 jugador contra CPU aleatoria.
 * Pantalla de juego: tablero y opción de terminar partida.
+
+| Objetivo | Fecha límite
+| -------- | -----
+| Prototipo jugable | 17 de julio de 2019
