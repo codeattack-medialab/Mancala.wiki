@@ -64,7 +64,8 @@ Similar pero aparecen los nombres donde se indica quien está jugando. No se pue
 
 La partida se reproduce automáticamente. Se puede pausar, avanzar o retroceder pasos.
 
-###Opciones de juego.
+### Opciones de juego
+
 Estos cambios prevalecen al cerrar el juego.
 * HUD inmersivo/minimalista: hace visible o no toda la información referente a las fichas fuera o dentro del tablero.
  
