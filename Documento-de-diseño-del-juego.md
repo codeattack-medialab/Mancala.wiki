@@ -2,6 +2,10 @@
 
 ## Diseño de pantallas
 
+[[Images/scenes-prototype1.png]]
+
+[Original en formato SVG](Images/scenes-prototype1.svg)
+
 ### Título
 
 La primera pantalla será la pantalla de título, que tendrá los elementos básicos:
