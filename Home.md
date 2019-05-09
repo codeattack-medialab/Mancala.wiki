@@ -13,6 +13,7 @@ Hay un [tablero en Trello](https://trello.com/b/WNcJ6R3R/mancala) para controlar
 | ------ | ------------
 | Cerebro del juego (lógica + IA) | Gargonslipfisk
 | Diseño de pantallas | rubendesanjuan
+| Esqueleto del proyecto en Godot | zenvoid
 | Definir pantallas de tutoriales e historia |
 
 ## Software necesario
