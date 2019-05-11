@@ -77,3 +77,16 @@ Estos cambios prevalecen al cerrar el juego.
 
 ### Historia del mancala y el Bao
 En una escena a parte se expone la información.
+
+## Diseño de escenas
+En esta sección se enumerarán todas las escenas de godot, así como los nodos que tendrá y la estructura que tendrá el código.
+### Parser entre python y Godot
+En la comunicación con python y Godot, Godot funcionará a  modo de interfaz humano - python, donde la persona hará un movimiento, este será codificado y enviado a pyhton. Python calculará todas las casillas recorridas y todos los movimientos que se han producido, y devolverá a godot la información para que muestre en el tablero lo sucedido. De este modo,  hay que definir qué información se envía y recibe.
+Estructura de los datos que Godot envía a Python: una vez que el jugador pulse una tecla y decida hacia donde se mueve, se enviará un dato estructurado como :
+* Movimiento.
+* Jugador.
+* (Hay que meter el resto).
+Si el jugador es una IA, se enviará una señal que le diga a python que es él quien elige movimiento.
+Por otra parte, Python devuelve un dato que puede ser, o bien una señal del movimiento ilegal, de modo que godot no hace nada, o una orden con la información de la jugada:
+* Una lista con todas las casillas que se recorren. Godot recorrerá estas casillas dejando las semillas.
+* Valor que diferencia entre terminar, combo, almacén, captura, captura y combo y jugador gana (se cumplen condiciones de victoria). Para realizar bien un combo bien otro movimiento, se ejecuta como si fuera una acción nueva con las restricciones que ofrece cada acción, eligiendo una casilla de los laterales o bien eligiendo la actual casilla si es un combo. Esta información se manda a Pyhton como si fuera un movimiento normal, codificado como antes mencionado.
