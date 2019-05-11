@@ -87,6 +87,7 @@ Estructura de los datos que Godot envía a Python: una vez que el jugador pulse 
 * Jugador.
 * (Hay que meter el resto).
 Si el jugador es una IA, se enviará una señal que le diga a python que es él quien elige movimiento.
+
 Por otra parte, Python devuelve un dato que puede ser, o bien una señal del movimiento ilegal, de modo que godot no hace nada, o una orden con la información de la jugada:
 * Una lista con todas las casillas que se recorren. Godot recorrerá estas casillas dejando las semillas.
 * Valor que diferencia entre terminar, combo, almacén, captura, captura y combo y jugador gana (se cumplen condiciones de victoria). Para realizar bien un combo bien otro movimiento, se ejecuta como si fuera una acción nueva con las restricciones que ofrece cada acción, eligiendo una casilla de los laterales o bien eligiendo la actual casilla si es un combo. Esta información se manda a Pyhton como si fuera un movimiento normal, codificado como antes mencionado.
