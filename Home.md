@@ -31,10 +31,7 @@ Fase de pre-producción. Planificación, diseño conceptual, bocetos y documenta
 
 El [cerebro del juego](https://github.com/Gargonslipfisk/Mancala/) con la lógica e inteligencia artificial está siendo desarrollado en paralelo por Gargonslipfisk.
 
-El siguiente objetivo sería crear un prototipo jugable, con los requisitos:
-
-* Pantalla de inicio: opción de empezar partida de 1 jugador contra CPU aleatoria.
-* Pantalla de juego: tablero y opción de terminar partida.
+El siguiente objetivo sería crear un prototipo jugable, con pantalla de juego, partida de 2 jugadores y opción de terminar partida.
 
 | Objetivo | Fecha límite
 | -------- | -----
