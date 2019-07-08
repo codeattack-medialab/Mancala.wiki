@@ -33,7 +33,7 @@ Elementos de la pantalla (El cambio de turno se produce al terminar la animació
 
 * Tablero.
 * Al seleccionar una casilla, aparecen dos flechas encima de la casilla elegida y se resalta la casilla donde terminaría la jugada en caso de ir en un sentido u otro y qué se captura. Se podrá elegir el sentido pulsando la flecha o las casillas adyacentes. (las flechas y casillas estarán en diferente color, rojo izquierda y azul derecha, por si juega alguien daltónico).
-* Al caer en la casilla cuadrada, aparece un menú pequeño (no mucho más grande que el tamaño de la casilla), con las opciones posibles para dicha casilla.
+* Al caer en la casilla cuadrada, aparece un menú pequeño (no mucho más grande que el tamaño de la casilla), con las opciones posibles para dicha casilla (continuar plantando o parar, recordando que esta regla solo se aplica si en dicha casilla hay seis o más fichas).
 * Fichas por colocar: aparecerán las propias fichas que quedan por poner, y un número que indica esta cantidad. Se podrá desactivar con la opción de "HUD minimalista", y activar con "HUD inmersivo". 
 * Fichas en juego por jugador, indica en una barra el porcentaje de fichas en juego entre el jugador 1 (rojo) y la  IA /jugador 2. Se podrá desactivar con la opción de "HUD minimalista", y activar con "HUD inmersivo". 
 * Aparecerán explícitamente las fichas del jugador no colocadas fuera del tablero, en su lado,y las de la máquina, al suyo.
