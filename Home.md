@@ -11,9 +11,9 @@ Hay un [tablero en Trello](https://trello.com/b/WNcJ6R3R/mancala) para controlar
 
 | Tareas | Encargado/a
 | ------ | ------------
-| Cerebro del juego (lógica + IA) | Gargonslipfisk
-| Diseño de pantallas | rubendesanjuan
-| Esqueleto del proyecto en Godot | zenvoid
+| Cerebro del juego | @rubendesanjuan
+| Diseño de pantallas | @rubendesanjuan
+| Esqueleto del proyecto en Godot | @zenvoid
 | Definir pantallas de tutoriales e historia |
 
 ## Software necesario
@@ -27,12 +27,11 @@ Hay un [tablero en Trello](https://trello.com/b/WNcJ6R3R/mancala) para controlar
 
 ## Estado actual y calendario
 
-Fase de pre-producción. Planificación, diseño conceptual, bocetos y documentación de desarrollo.
+En desarrollo de la lógica del juego, la fase kunamua ya es jugable casi en su totalidad. El juego se hará integramente en godot. Se prescindirá de una IA de momento.
 
-El [cerebro del juego](https://github.com/Gargonslipfisk/Mancala/) con la lógica e inteligencia artificial está siendo desarrollado en paralelo por Gargonslipfisk.
+Antes de 2020 se intentará tener el propotipo completamente jugable por dos jugadores en local (con ratón).
 
-El siguiente objetivo sería crear un prototipo jugable, con pantalla de juego, partida de 2 jugadores y opción de terminar partida.
 
 | Objetivo | Fecha límite
 | -------- | -----
-| Prototipo jugable | 17 de julio de 2019
+| Prototipo jugable | 31 de diciembre de 2019
