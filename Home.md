@@ -13,7 +13,7 @@ Hay un [tablero en Trello](https://trello.com/b/WNcJ6R3R/mancala) para controlar
 | ------ | ------------
 | Cerebro del juego | @rubendesanjuan
 | Diseño de pantallas | @rubendesanjuan
-| Esqueleto del proyecto en Godot | @zenvoid
+| Esqueleto del proyecto en Godot |
 | Definir pantallas de tutoriales e historia |
 
 ## Software necesario
