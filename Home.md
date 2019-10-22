@@ -21,7 +21,6 @@ Hay un [tablero en Trello](https://trello.com/b/WNcJ6R3R/mancala) para controlar
 | Software | Versión | Notas
 | -------- | ------- | -----
 | Godot Game Engine | 3.1.1 | Muy importante usar exactamente la versión 3.1.1
-| Git (Github) | | El _cerebro_ del juego estará alojado en github
 | Subversion (tortoiseSVN) | | Repositorio para el proyecto de Godot y _assets_
 
 ## Estado actual y calendario
