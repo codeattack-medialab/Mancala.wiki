@@ -2,9 +2,9 @@
 
 ## Diseño de pantallas
 
-[[Images/scenes-prototype1.png]]
+[[Images/scenes-revision2.png]]
 
-[Original en formato SVG](Images/scenes-prototype1.svg)
+[Original en formato SVG](Images/scenes-revision2.svg)
 
 ### Título
 
